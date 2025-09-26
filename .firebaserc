@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "studentattendence-bca4f",
+    "student_attendence": "studentattendence-bca4f"
+  },
+  "targets": {},
+  "etags": {}
+}
